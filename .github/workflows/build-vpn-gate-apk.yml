@@ -11,8 +11,8 @@ permissions:
   contents: read
 
 env:
-  ANDROID_HOME: ${{ runner.temp }}/android-sdk
-  ANDROID_SDK_ROOT: ${{ runner.temp }}/android-sdk
+  ANDROID_HOME: ${{ github.workspace }}/.android-sdk
+  ANDROID_SDK_ROOT: ${{ github.workspace }}/.android-sdk
 
 jobs:
   build:
